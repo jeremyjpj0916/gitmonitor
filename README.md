@@ -215,6 +215,7 @@ Thanks to everyone who has contributed to **GitHub Monitor** — see [CONTRIBUTO
 | <a href="https://github.com/Christiansada"><img src="https://avatars.githubusercontent.com/u/95037926?v=4&s=80" width="40" height="40" alt="@Christiansada" /></a> | [@Christiansada](https://github.com/Christiansada) | Contributor | 1 | PR #80: fix(rag): warn when GitHub truncates the repository tree |
 | <a href="https://github.com/piyushh62"><img src="https://avatars.githubusercontent.com/u/136953308?v=4&s=80" width="40" height="40" alt="@piyushh62" /></a> | [@piyushh62](https://github.com/piyushh62) | Contributor | 4 | PR #81: fix(rag): recover stale indexing jobs on backend startup; PR #84: feat(rag): fetch repository files with bounded concurrency; PR #97: fix(auth): clear stale repository on cross-tab account changes; PR #98: fix(ui): recover from render errors and redirect unknown routes |
 | <a href="https://github.com/Anakintano"><img src="https://avatars.githubusercontent.com/u/126348043?v=4&s=80" width="40" height="40" alt="@Anakintano" /></a> | [@Anakintano](https://github.com/Anakintano) | Contributor | 1 | PR #99: Group dashboard activity by the viewer’s local date |
+| <a href="https://github.com/blazze-dev"><img src="https://avatars.githubusercontent.com/u/297856007?v=4&s=80" width="40" height="40" alt="@blazze-dev" /></a> | [@blazze-dev](https://github.com/blazze-dev) | Contributor | 1 | PR #103: feat: lint backend JavaScript in CI |
 <!-- CONTRIBUTORS:END -->
 
 ---
